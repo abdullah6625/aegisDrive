@@ -1,0 +1,2 @@
+*.sh text eol=lf
+infra/postgres/init/*.sh text eol=lf

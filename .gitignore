@@ -1,0 +1,29 @@
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+.secrets/
+*.pem
+*.key
+
+# Private local file storage
+.local-storage/
+
+# Node / TypeScript
+node_modules/
+dist/
+.next/
+coverage/
+*.tsbuildinfo
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
